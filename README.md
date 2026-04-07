@@ -1,1 +1,1 @@
-# Hospital-Management-Project-using-C-
+# Hospital-Management-Project-using-C++
